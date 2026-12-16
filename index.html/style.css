@@ -1,0 +1,136 @@
+
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background: linear-gradient(135deg, #0d6efd, #052c65);
+}
+
+/* MENU */
+.navbar {
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .nav-link {
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #0dcaf0;
+}
+
+/* INICIO */
+.inicio {
+    background: linear-gradient(135deg, #052c65, #0d6efd);
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+}
+
+.inicio p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TITULOS */
+.titulo-seccion {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* QUIENES SOMOS */
+#nosotros img {
+    width: 100%;
+    min-height: 250px;
+    object-fit: cover;
+}
+
+/* TARJETAS */
+.tarjeta {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* BOTONES */
+.btn {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}
+
+.form-control {
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* VIDEO */
+.video-contenedor {
+    max-width: 800px;
+}
+
+/* PIE DE PAGINA */
+.pie-pagina {
+    background-color: #052c65;
+}
+
+/* ADAPTACION PARA CELULARES */
+@media (max-width: 576px) {
+
+    .encabezado h1 {
+        font-size: 2rem;
+    }
+
+    .inicio {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+
+    .inicio h2 {
+        font-size: 1.8rem;
+    }
+
+    .inicio .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+    }
+
+    .tarjeta img {
+        height: 180px;
+    }
+
+}
